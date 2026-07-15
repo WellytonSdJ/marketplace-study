@@ -1,0 +1,44 @@
+# Dependências
+node_modules/
+
+# Build
+dist/
+build/
+
+# Variáveis de ambiente (NUNCA versionar)
+.env
+.env.local
+.env.*.local
+
+# Prisma — client gerado (recriado com prisma generate)
+node_modules/.prisma/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Cobertura de testes
+coverage/
+.nyc_output/
+
+# Cache
+.eslintcache
+.cache/
+
+# Docker (volumes locais, se criar)
+docker/data/
+
+# Uploads locais (se implementar)
+uploads/

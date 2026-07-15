@@ -234,6 +234,8 @@ const user = result.rows[0] ?? null
 - O que é `ACID` em transações SQL?
 - O que é `ON DELETE CASCADE` vs `RESTRICT`?
 
+> 📚 Essas 6 perguntas têm uma aula completa (com exemplos do nosso schema, analogias e exercícios) em → [Fase 2 Extra — Aula dos Conceitos](phase-2-database-conceitos.md). Não é pré-requisito pra avançar, é conteúdo complementar pra quando bater a curiosidade.
+
 ---
 
 ## Próximo passo

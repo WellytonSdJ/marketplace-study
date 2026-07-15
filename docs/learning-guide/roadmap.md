@@ -17,7 +17,7 @@ Complete uma fase por vez. Não avance até ter o resultado esperado funcionando
 | # | Fase | Foco principal | Tempo estimado |
 |---|---|---|---|
 | 1 | [Setup do Projeto](phase-1-setup.md) | Configuração, TypeScript, Express | 1–2 dias |
-| 2 | [Banco de Dados](phase-2-database.md) | SQL puro, schema, Prisma | 3–5 dias |
+| 2 | [Banco de Dados](phase-2-database.md) (+ [aula de conceitos](phase-2-database-conceitos.md)) | SQL puro, schema, Prisma | 3–5 dias |
 | 3 | [Autenticação](phase-3-auth.md) | JWT, bcrypt, middleware | 3–4 dias |
 | 4 | [Produtos e Catálogo](phase-4-products.md) | CRUD, ORM vs SQL, paginação | 3–5 dias |
 | 5 | [Pedidos e Compras](phase-5-orders.md) | Transações SQL, carrinho, checkout | 4–6 dias |

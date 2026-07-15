@@ -182,6 +182,8 @@ Ao final desta fase:
 - O que são módulos CommonJS vs ESModules no Node.js
 - Como o Express processa middlewares em cadeia
 
+> 📚 Essas perguntas (+ uma explicação de por que a arquitetura do projeto é assim) têm uma aula completa em → [Fase 1 Extra — Aula dos Conceitos](phase-1-setup-conceitos.md). Não é pré-requisito pra avançar, é conteúdo complementar pra quando bater a curiosidade.
+
 ---
 
 ## Próximo passo

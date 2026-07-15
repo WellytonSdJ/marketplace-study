@@ -39,8 +39,10 @@ npm init -y
 
 ```bash
 npm install express
-npm install -D typescript ts-node-dev @types/express @types/node
+npm install -D typescript@^5.6.0 ts-node-dev @types/express @types/node
 ```
+
+> Use TypeScript `^5.6.0` (não a `7.x`). O `@typescript-eslint/parser` (instalado no passo 9) ainda não suporta TypeScript 7, e a instalação do ESLint falha com erro `ERESOLVE` se você estiver numa versão mais nova.
 
 ### 3. Criar o `tsconfig.json`
 
@@ -98,9 +100,9 @@ app.listen(PORT, () => {
 
 ### 7. Configurar variáveis de ambiente
 
-Instale `dotenv`:
+Instale `dotenv` e `zod`:
 ```bash
-npm install dotenv
+npm install dotenv zod
 ```
 
 Crie `.env` (copie de `.env.example` → [Tech Stack](../technical/tech-stack.md#envexample-referência))
@@ -127,15 +129,28 @@ export const env = envSchema.parse(process.env)
 
 ### 8. Subir o banco de dados com Docker
 
-Crie `docker-compose.yml` → [Tech Stack](../technical/tech-stack.md#docker-composeyml-referência)
+Crie `docker-compose.yml` (atenção ao nome: hífen, não ponto) → [Tech Stack](../technical/tech-stack.md#docker-composeyml-referência)
 
 ```bash
-docker-compose up -d
+docker compose up -d
 ```
+
+> Comando moderno é `docker compose` (com espaço), não `docker-compose` (com hífen). Ambos funcionam com Docker Desktop atualizado, mas prefira o com espaço.
 
 Verifique se o banco está rodando:
 ```bash
-docker-compose ps
+docker compose ps
+```
+
+Se a tabela vier vazia (sem nenhuma linha abaixo do cabeçalho), o container não subiu. Confira se:
+
+- Você está na pasta raiz do projeto (onde está o `docker-compose.yml`)
+- O Docker Desktop está aberto e rodando
+
+Para ver o que aconteceu, rode sem o `-d` (mostra os logs em tempo real) ou liste todos os containers, incluindo os parados:
+```bash
+docker compose up
+docker ps -a
 ```
 
 ### 9. Configurar ESLint e Prettier

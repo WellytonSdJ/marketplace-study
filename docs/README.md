@@ -38,6 +38,7 @@ Cada fase do guia de aprendizado introduz um conceito novo e tem resultado verif
 | [Autorização](technical/api/authorization.md) | RBAC — roles, permissões e middlewares |
 | [Regras de Negócio](technical/business-rules/index.md) | Índice das regras por domínio |
 | [Padrões de Projeto](technical/patterns.md) | Repository, Service Layer, DTO e outros |
+| [Git Workflow](technical/git-workflow.md) | Padrão de commits (Conventional Commits) e versionamento automático |
 
 ### Regras de Negócio por Domínio
 

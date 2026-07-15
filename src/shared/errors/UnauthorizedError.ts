@@ -1,0 +1,1 @@
+// UnauthorizedError.ts

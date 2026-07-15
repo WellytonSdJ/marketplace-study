@@ -1,0 +1,1 @@
+// product.repository.ts (Prisma)
